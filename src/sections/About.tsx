@@ -117,7 +117,8 @@ const About: React.FC = () => {
 
   // const removeEducation = (id: number) => {
   //   setEducationData(educationData.filter((item) => item.id !== id));
-  // };
+  // }; comments are added
+  
 
   // const removeInternship = (id: number) => {
   //   setInternshipData(internshipData.filter((item) => item.id !== id));
