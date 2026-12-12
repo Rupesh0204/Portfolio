@@ -69,7 +69,7 @@ const Projects: React.FC = () => {
       "/ECO42.png",
       "/ECO43.png",
       ],
-      liveUrl: "https://eco-swap-flax.vercel.app/items"
+      liveUrl: "https:/RCP-swap-flax.vercel.app/items"
     },
     {
       id: 2,
@@ -78,8 +78,18 @@ const Projects: React.FC = () => {
       skills: ["Next.js 14", "FastAPI", "Anthropic API", "Supabase", "PostgreSQL", "Stripe"],
       githubUrl: "https://github.com/Rupesh0204/Research-Analyzer.git",
       image: "/RCP.png",
-      screenshots: [
-      "/Research-Copilot-Pro.png",
+       screenshots: [
+      "RCP1.png",
+      "RCP2.png",
+      "RCP3.png",
+      "RCP4.png",
+      "RCP5.png",
+      "RCP6.png",
+      "RCP7.png",
+      "RCP8.png",
+      "RCP9.png",
+      "RCP10.png",
+      "RCP11.png",
       ],
      liveUrl: "https://research-copilot-beryl.vercel.app/"
     },
